@@ -33,7 +33,7 @@
     "coverageDescriptiveList": "https://s3.us-east-2.wasabisys.com/oml-urbanatlases/extents/coverage-list.json",
     "volumeExtentsFile": "https://s3.us-east-2.wasabisys.com/oml-urbanatlases/extents/portland-volume-extents.topojson",
     "footprintsDissolved": "https://s3.us-east-2.wasabisys.com/oml-urbanatlases/extents/extents-dissolved.geojson",
-    "geocodeKey": "DY88zutnCSJjg1OmMrUF",
+    "geocodeKey": "uaRwHHqebjalmxR0eRcI",
     "aboutPage": "https://www.leventhalmap.org/projects/digital-projects/atlascope/",
     "outOfBoundsMessage": {
         "url": "https://www.leventhalmap.org/donate/sponsor-an-atlas/",
