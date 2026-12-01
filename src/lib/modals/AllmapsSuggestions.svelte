@@ -8,7 +8,7 @@
 
   const API = "https://annotations.allmaps.org/maps";
   const LIMIT = 10;
-  const MAX_AREA = 5000000;
+  const MAX_AREA = 50000000;
 
   let open = $state(false);
   let loading = $state(false);
